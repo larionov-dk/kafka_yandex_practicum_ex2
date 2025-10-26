@@ -1,0 +1,272 @@
+C:\Users\user2\PycharmProjects\Kafka\.venv\Scripts\python.exe C:\Users\user2\PycharmProjects\Kafka\main.py 
+🔧 Инициализация приложения:
+   Bootstrap servers: localhost:19092,localhost:19093,localhost:19094
+   Топик: user-actions
+2025-10-26 17:07:51,728 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:07:51,728 - kafka.conn - INFO - Probing node bootstrap-1 broker version
+2025-10-26 17:07:51,729 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:07:51,838 - kafka.conn - INFO - Broker version identified as 2.5.0
+2025-10-26 17:07:51,839 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2025-10-26 17:07:51,849 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('user-actions',)
+2025-10-26 17:07:51,851 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('user-actions',)
+✅ Все компоненты инициализированы
+============================================================
+🚀 ЗАПУСК KAFKA ПРИЛОЖЕНИЯ
+============================================================
+⏳ Ожидание полного запуска Kafka кластера...
+✅ Kafka кластер готов!
+📥 Запуск консьюмеров...
+✅ Консьюмеры запущены
+⏳ Ожидание инициализации консьюмеров...
+2025-10-26 17:08:21,858 - consumers - INFO - SingleMessageConsumer запущен для топика user-actions
+2025-10-26 17:08:21,860 - consumers - INFO - BatchMessageConsumer запущен для топика user-actions
+2025-10-26 17:08:21,860 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: connecting to localhost:19094 [('::1', 19094, 0, 0) IPv6]
+2025-10-26 17:08:21,861 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: connecting to localhost:19094 [('::1', 19094, 0, 0) IPv6]
+2025-10-26 17:08:21,861 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,862 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,971 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:21,972 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:21,975 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,977 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,978 - kafka.cluster - INFO - Group coordinator for batch-consumer-group is BrokerMetadata(nodeId='coordinator-2', host='localhost', port=19093, rack=None)
+2025-10-26 17:08:21,979 - kafka.coordinator - INFO - Discovered coordinator coordinator-2 for group batch-consumer-group
+2025-10-26 17:08:21,980 - kafka.cluster - INFO - Group coordinator for single-consumer-group is BrokerMetadata(nodeId='coordinator-2', host='localhost', port=19093, rack=None)
+2025-10-26 17:08:21,980 - kafka.coordinator - INFO - Discovered coordinator coordinator-2 for group single-consumer-group
+2025-10-26 17:08:21,980 - kafka.coordinator - INFO - Starting new heartbeat thread
+2025-10-26 17:08:21,980 - kafka.coordinator - INFO - Starting new heartbeat thread
+2025-10-26 17:08:21,981 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group batch-consumer-group
+2025-10-26 17:08:21,981 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group single-consumer-group
+2025-10-26 17:08:21,984 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:21,985 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:21,985 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,986 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connected> [IPv6 ('::1', 19094, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:21,986 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connected> [IPv6 ('::1', 19093, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:21,986 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:21,987 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:19094 <connected> [IPv6 ('::1', 19094, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:21,988 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-2 host=localhost:19093 <connected> [IPv6 ('::1', 19093, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:22,092 - kafka.coordinator - INFO - (Re-)joining group single-consumer-group
+2025-10-26 17:08:22,093 - kafka.coordinator - INFO - (Re-)joining group batch-consumer-group
+2025-10-26 17:08:22,096 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:08:22,096 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:08:22,097 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:08:22,098 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,149 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2025-10-26 17:08:25,151 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:08:25,152 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,153 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connected> [IPv6 ('::1', 19092, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:25,163 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2025-10-26 17:08:25,165 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:25,166 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,166 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connected> [IPv6 ('::1', 19092, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:25,235 - kafka.coordinator - INFO - Successfully joined group single-consumer-group with generation 1
+2025-10-26 17:08:25,236 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='user-actions', partition=0), TopicPartition(topic='user-actions', partition=1), TopicPartition(topic='user-actions', partition=2)]
+2025-10-26 17:08:25,236 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='user-actions', partition=0), TopicPartition(topic='user-actions', partition=1), TopicPartition(topic='user-actions', partition=2)} for group single-consumer-group
+2025-10-26 17:08:25,238 - kafka.coordinator - INFO - Successfully joined group batch-consumer-group with generation 1
+2025-10-26 17:08:25,238 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='user-actions', partition=0), TopicPartition(topic='user-actions', partition=1), TopicPartition(topic='user-actions', partition=2)]
+2025-10-26 17:08:25,238 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='user-actions', partition=0), TopicPartition(topic='user-actions', partition=1), TopicPartition(topic='user-actions', partition=2)} for group batch-consumer-group
+2025-10-26 17:08:25,251 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:25,251 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,265 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: connecting to localhost:19094 [('::1', 19094, 0, 0) IPv6]
+2025-10-26 17:08:25,266 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,365 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: connecting to localhost:19094 [('::1', 19094, 0, 0) IPv6]
+2025-10-26 17:08:25,365 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,391 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:08:25,392 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:08:25,505 - consumers - INFO - Обработано сообщение: cf96c4ac-5519-440a-99ec-ba81d344344c
+2025-10-26 17:08:25,505 - consumers - INFO - Обработано сообщение: e511c408-dce6-43d2-8626-d94f1e60ba32
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: ee66bdcb-8800-44af-9ac9-7465973352fb
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: 582b4413-2998-4274-abf8-e42fc0c3196a
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: b2174e9a-2cf7-4913-80a6-12eb00357fd1
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: f9ec756a-7301-4585-b31e-aed32cb6f7d9
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: c8b4e669-9948-4ae2-8489-475bb9c0177c
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: a6b7cef0-8145-4eae-ac44-3bcdfafd1602
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: 77cecb43-f98f-4782-995b-5df43c682028
+2025-10-26 17:08:25,507 - consumers - INFO - Обработано сообщение: 3194efce-3311-48ea-a745-36666e36ce0d
+2025-10-26 17:08:25,512 - consumers - INFO - Получена пачка из 10 сообщений
+2025-10-26 17:08:25,512 - consumers - INFO - Обработано сообщение из пачки: cf96c4ac-5519-440a-99ec-ba81d344344c
+2025-10-26 17:08:25,512 - consumers - INFO - Обработано сообщение из пачки: e511c408-dce6-43d2-8626-d94f1e60ba32
+2025-10-26 17:08:25,512 - consumers - INFO - Обработано сообщение из пачки: ee66bdcb-8800-44af-9ac9-7465973352fb
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: 582b4413-2998-4274-abf8-e42fc0c3196a
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: b2174e9a-2cf7-4913-80a6-12eb00357fd1
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: f9ec756a-7301-4585-b31e-aed32cb6f7d9
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: c8b4e669-9948-4ae2-8489-475bb9c0177c
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: a6b7cef0-8145-4eae-ac44-3bcdfafd1602
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: 77cecb43-f98f-4782-995b-5df43c682028
+2025-10-26 17:08:25,513 - consumers - INFO - Обработано сообщение из пачки: 3194efce-3311-48ea-a745-36666e36ce0d
+SingleMessageConsumer получил: {'message_id': 'cf96c4ac-5519-440a-99ec-ba81d344344c', 'user_id': 'user_31', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.300314', 'metadata': {'sequence': 4, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'e511c408-dce6-43d2-8626-d94f1e60ba32', 'user_id': 'user_65', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.514925', 'metadata': {'sequence': 5, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'ee66bdcb-8800-44af-9ac9-7465973352fb', 'user_id': 'user_54', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.948365', 'metadata': {'sequence': 7, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '582b4413-2998-4274-abf8-e42fc0c3196a', 'user_id': 'user_7', 'action': 'logout', 'timestamp': '2025-10-26T17:06:35.354431', 'metadata': {'sequence': 9, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'b2174e9a-2cf7-4913-80a6-12eb00357fd1', 'user_id': 'user_70', 'action': 'purchase', 'timestamp': '2025-10-26T17:06:36.178116', 'metadata': {'sequence': 13, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'f9ec756a-7301-4585-b31e-aed32cb6f7d9', 'user_id': 'user_38', 'action': 'view_page', 'timestamp': '2025-10-26T17:06:36.580412', 'metadata': {'sequence': 15, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'c8b4e669-9948-4ae2-8489-475bb9c0177c', 'user_id': 'user_62', 'action': 'purchase', 'timestamp': '2025-10-26T17:06:38.222513', 'metadata': {'sequence': 23, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'a6b7cef0-8145-4eae-ac44-3bcdfafd1602', 'user_id': 'user_47', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:06:38.437882', 'metadata': {'sequence': 24, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '77cecb43-f98f-4782-995b-5df43c682028', 'user_id': 'user_55', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:06:38.842671', 'metadata': {'sequence': 26, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '3194efce-3311-48ea-a745-36666e36ce0d', 'user_id': 'user_61', 'action': 'login', 'timestamp': '2025-10-26T17:06:39.465000', 'metadata': {'sequence': 29, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'cf96c4ac-5519-440a-99ec-ba81d344344c', 'user_id': 'user_31', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.300314', 'metadata': {'sequence': 4, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'e511c408-dce6-43d2-8626-d94f1e60ba32', 'user_id': 'user_65', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.514925', 'metadata': {'sequence': 5, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'ee66bdcb-8800-44af-9ac9-7465973352fb', 'user_id': 'user_54', 'action': 'login', 'timestamp': '2025-10-26T17:06:34.948365', 'metadata': {'sequence': 7, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': '582b4413-2998-4274-abf8-e42fc0c3196a', 'user_id': 'user_7', 'action': 'logout', 'timestamp': '2025-10-26T17:06:35.354431', 'metadata': {'sequence': 9, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'b2174e9a-2cf7-4913-80a6-12eb00357fd1', 'user_id': 'user_70', 'action': 'purchase', 'timestamp': '2025-10-26T17:06:36.178116', 'metadata': {'sequence': 13, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'f9ec756a-7301-4585-b31e-aed32cb6f7d9', 'user_id': 'user_38', 'action': 'view_page', 'timestamp': '2025-10-26T17:06:36.580412', 'metadata': {'sequence': 15, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'c8b4e669-9948-4ae2-8489-475bb9c0177c', 'user_id': 'user_62', 'action': 'purchase', 'timestamp': '2025-10-26T17:06:38.222513', 'metadata': {'sequence': 23, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': 'a6b7cef0-8145-4eae-ac44-3bcdfafd1602', 'user_id': 'user_47', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:06:38.437882', 'metadata': {'sequence': 24, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': '77cecb43-f98f-4782-995b-5df43c682028', 'user_id': 'user_55', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:06:38.842671', 'metadata': {'sequence': 26, 'source': 'test_app'}}
+BatchMessageConsumer получил: {'message_id': '3194efce-3311-48ea-a745-36666e36ce0d', 'user_id': 'user_61', 'action': 'login', 'timestamp': '2025-10-26T17:06:39.465000', 'metadata': {'sequence': 29, 'source': 'test_app'}}
+2025-10-26 17:08:25,543 - consumers - INFO - Успешно обработана пачка из 10 сообщений
+🎯 Запуск продюсера...
+📤 Отправка 30 тестовых сообщений...
+Отправлено сообщение: {'message_id': '1eb2737e-776f-4db8-80e8-47caa29d30e8', 'user_id': 'user_71', 'action': 'login', 'timestamp': '2025-10-26T17:08:36.862710', 'metadata': {'sequence': 0, 'source': 'test_app'}}
+2025-10-26 17:08:36,864 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: connecting to localhost:19092 [('::1', 19092, 0, 0) IPv6]
+2025-10-26 17:08:36,865 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connecting> [IPv6 ('::1', 19092, 0, 0)]>: Connection complete.
+2025-10-26 17:08:36,865 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-1 host=localhost:19092 <connected> [IPv6 ('::1', 19092, 0, 0)]>: Closing connection. 
+2025-10-26 17:08:36,879 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: connecting to localhost:19093 [('::1', 19093, 0, 0) IPv6]
+2025-10-26 17:08:36,880 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connecting> [IPv6 ('::1', 19093, 0, 0)]>: Connection complete.
+SingleMessageConsumer получил: {'message_id': '1eb2737e-776f-4db8-80e8-47caa29d30e8', 'user_id': 'user_71', 'action': 'login', 'timestamp': '2025-10-26T17:08:36.862710', 'metadata': {'sequence': 0, 'source': 'test_app'}}
+2025-10-26 17:08:36,935 - consumers - INFO - Обработано сообщение: 1eb2737e-776f-4db8-80e8-47caa29d30e8
+2025-10-26 17:08:36,942 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 0
+Отправлено сообщение: {'message_id': '7bfbacc3-91a9-4960-ab54-adb7ad5aa91e', 'user_id': 'user_53', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.079484', 'metadata': {'sequence': 1, 'source': 'test_app'}}
+2025-10-26 17:08:37,115 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 1
+2025-10-26 17:08:37,115 - consumers - INFO - Обработано сообщение: 7bfbacc3-91a9-4960-ab54-adb7ad5aa91e
+SingleMessageConsumer получил: {'message_id': '7bfbacc3-91a9-4960-ab54-adb7ad5aa91e', 'user_id': 'user_53', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.079484', 'metadata': {'sequence': 1, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '511a43ed-b2b1-4481-98cf-c58dd252bf69', 'user_id': 'user_92', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.281440', 'metadata': {'sequence': 2, 'source': 'test_app'}}
+2025-10-26 17:08:37,315 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 10
+2025-10-26 17:08:37,315 - consumers - INFO - Обработано сообщение: 511a43ed-b2b1-4481-98cf-c58dd252bf69
+SingleMessageConsumer получил: {'message_id': '511a43ed-b2b1-4481-98cf-c58dd252bf69', 'user_id': 'user_92', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.281440', 'metadata': {'sequence': 2, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'fb744d58-2bc0-4366-bf96-4b5f33782e80', 'user_id': 'user_78', 'action': 'logout', 'timestamp': '2025-10-26T17:08:37.486309', 'metadata': {'sequence': 3, 'source': 'test_app'}}
+2025-10-26 17:08:37,513 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 11
+2025-10-26 17:08:37,515 - consumers - INFO - Обработано сообщение: fb744d58-2bc0-4366-bf96-4b5f33782e80
+SingleMessageConsumer получил: {'message_id': 'fb744d58-2bc0-4366-bf96-4b5f33782e80', 'user_id': 'user_78', 'action': 'logout', 'timestamp': '2025-10-26T17:08:37.486309', 'metadata': {'sequence': 3, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '6bbbaffe-3d38-4f6f-9418-2f6c1115fccf', 'user_id': 'user_26', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.689805', 'metadata': {'sequence': 4, 'source': 'test_app'}}
+2025-10-26 17:08:37,705 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: connecting to localhost:19094 [('::1', 19094, 0, 0) IPv6]
+2025-10-26 17:08:37,706 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connecting> [IPv6 ('::1', 19094, 0, 0)]>: Connection complete.
+Отправлено сообщение: {'message_id': '243b937d-80de-4948-85d4-3f45ade11da9', 'user_id': 'user_58', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.891217', 'metadata': {'sequence': 5, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '243b937d-80de-4948-85d4-3f45ade11da9', 'user_id': 'user_58', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.891217', 'metadata': {'sequence': 5, 'source': 'test_app'}}
+2025-10-26 17:08:37,949 - consumers - INFO - Обработано сообщение: 243b937d-80de-4948-85d4-3f45ade11da9
+2025-10-26 17:08:37,950 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 2
+SingleMessageConsumer получил: {'message_id': '6bbbaffe-3d38-4f6f-9418-2f6c1115fccf', 'user_id': 'user_26', 'action': 'login', 'timestamp': '2025-10-26T17:08:37.689805', 'metadata': {'sequence': 4, 'source': 'test_app'}}
+2025-10-26 17:08:37,975 - consumers - INFO - Обработано сообщение: 6bbbaffe-3d38-4f6f-9418-2f6c1115fccf
+2025-10-26 17:08:37,988 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 0
+Отправлено сообщение: {'message_id': 'c1d09e7a-5bd2-41c0-a29c-33cb3bc2a33f', 'user_id': 'user_57', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.094549', 'metadata': {'sequence': 6, 'source': 'test_app'}}
+2025-10-26 17:08:38,119 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 1
+2025-10-26 17:08:38,120 - consumers - INFO - Обработано сообщение: c1d09e7a-5bd2-41c0-a29c-33cb3bc2a33f
+SingleMessageConsumer получил: {'message_id': 'c1d09e7a-5bd2-41c0-a29c-33cb3bc2a33f', 'user_id': 'user_57', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.094549', 'metadata': {'sequence': 6, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '56ea8996-d2e0-4f17-a26e-65bc09f3f79a', 'user_id': 'user_80', 'action': 'logout', 'timestamp': '2025-10-26T17:08:38.298825', 'metadata': {'sequence': 7, 'source': 'test_app'}}
+2025-10-26 17:08:38,324 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:38,325 - consumers - INFO - Обработано сообщение: 56ea8996-d2e0-4f17-a26e-65bc09f3f79a
+2025-10-26 17:08:38,326 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 3
+SingleMessageConsumer получил: {'message_id': '56ea8996-d2e0-4f17-a26e-65bc09f3f79a', 'user_id': 'user_80', 'action': 'logout', 'timestamp': '2025-10-26T17:08:38.298825', 'metadata': {'sequence': 7, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '8c0fa48c-6b1c-49de-9644-f0ee40475cc1', 'user_id': 'user_13', 'action': 'login', 'timestamp': '2025-10-26T17:08:38.500410', 'metadata': {'sequence': 8, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '8c0fa48c-6b1c-49de-9644-f0ee40475cc1', 'user_id': 'user_13', 'action': 'login', 'timestamp': '2025-10-26T17:08:38.500410', 'metadata': {'sequence': 8, 'source': 'test_app'}}
+2025-10-26 17:08:38,525 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 2
+2025-10-26 17:08:38,527 - consumers - INFO - Обработано сообщение: 8c0fa48c-6b1c-49de-9644-f0ee40475cc1
+Отправлено сообщение: {'message_id': '2a1753e9-ea03-4447-a3b8-bacd901c58db', 'user_id': 'user_84', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.701474', 'metadata': {'sequence': 9, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '2a1753e9-ea03-4447-a3b8-bacd901c58db', 'user_id': 'user_84', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.701474', 'metadata': {'sequence': 9, 'source': 'test_app'}}
+2025-10-26 17:08:38,726 - consumers - INFO - Обработано сообщение: 2a1753e9-ea03-4447-a3b8-bacd901c58db
+2025-10-26 17:08:38,726 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 12
+Отправлено сообщение: {'message_id': '3100a9dc-a887-4dde-96ba-4fd2d25c1835', 'user_id': 'user_26', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.904184', 'metadata': {'sequence': 10, 'source': 'test_app'}}
+2025-10-26 17:08:38,929 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 4
+2025-10-26 17:08:38,931 - consumers - INFO - Обработано сообщение: 3100a9dc-a887-4dde-96ba-4fd2d25c1835
+SingleMessageConsumer получил: {'message_id': '3100a9dc-a887-4dde-96ba-4fd2d25c1835', 'user_id': 'user_26', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:38.904184', 'metadata': {'sequence': 10, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'df1168eb-2f46-433f-b7d0-fcb41f26bf66', 'user_id': 'user_67', 'action': 'login', 'timestamp': '2025-10-26T17:08:39.105198', 'metadata': {'sequence': 11, 'source': 'test_app'}}
+2025-10-26 17:08:39,130 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 5
+2025-10-26 17:08:39,132 - consumers - INFO - Обработано сообщение: df1168eb-2f46-433f-b7d0-fcb41f26bf66
+SingleMessageConsumer получил: {'message_id': 'df1168eb-2f46-433f-b7d0-fcb41f26bf66', 'user_id': 'user_67', 'action': 'login', 'timestamp': '2025-10-26T17:08:39.105198', 'metadata': {'sequence': 11, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '531ae7ae-312a-4e50-9335-8973f6d5db34', 'user_id': 'user_31', 'action': 'login', 'timestamp': '2025-10-26T17:08:39.307891', 'metadata': {'sequence': 12, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '531ae7ae-312a-4e50-9335-8973f6d5db34', 'user_id': 'user_31', 'action': 'login', 'timestamp': '2025-10-26T17:08:39.307891', 'metadata': {'sequence': 12, 'source': 'test_app'}}
+2025-10-26 17:08:39,332 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 6
+2025-10-26 17:08:39,333 - consumers - INFO - Обработано сообщение: 531ae7ae-312a-4e50-9335-8973f6d5db34
+Отправлено сообщение: {'message_id': 'd67c3010-2592-4758-a19f-3a301398ba9e', 'user_id': 'user_23', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:39.512724', 'metadata': {'sequence': 13, 'source': 'test_app'}}
+2025-10-26 17:08:39,536 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:39,537 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 3
+2025-10-26 17:08:39,539 - consumers - INFO - Обработано сообщение: d67c3010-2592-4758-a19f-3a301398ba9e
+SingleMessageConsumer получил: {'message_id': 'd67c3010-2592-4758-a19f-3a301398ba9e', 'user_id': 'user_23', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:39.512724', 'metadata': {'sequence': 13, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'dc736d01-eb96-4b97-b36e-b1883c35ba4f', 'user_id': 'user_78', 'action': 'logout', 'timestamp': '2025-10-26T17:08:39.716110', 'metadata': {'sequence': 14, 'source': 'test_app'}}
+2025-10-26 17:08:39,744 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:39,746 - consumers - INFO - Обработано сообщение: dc736d01-eb96-4b97-b36e-b1883c35ba4f
+2025-10-26 17:08:39,747 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 13
+SingleMessageConsumer получил: {'message_id': 'dc736d01-eb96-4b97-b36e-b1883c35ba4f', 'user_id': 'user_78', 'action': 'logout', 'timestamp': '2025-10-26T17:08:39.716110', 'metadata': {'sequence': 14, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '27a5d107-10d1-4919-aa28-d6a35fdf6e26', 'user_id': 'user_84', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:39.919121', 'metadata': {'sequence': 15, 'source': 'test_app'}}
+2025-10-26 17:08:39,967 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:39,968 - consumers - INFO - Обработано сообщение: 27a5d107-10d1-4919-aa28-d6a35fdf6e26
+2025-10-26 17:08:39,970 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 7
+SingleMessageConsumer получил: {'message_id': '27a5d107-10d1-4919-aa28-d6a35fdf6e26', 'user_id': 'user_84', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:39.919121', 'metadata': {'sequence': 15, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'e38534e7-b24f-4cab-8781-e61e107c3abe', 'user_id': 'user_15', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:40.122146', 'metadata': {'sequence': 16, 'source': 'test_app'}}
+2025-10-26 17:08:40,145 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 14
+2025-10-26 17:08:40,146 - consumers - INFO - Обработано сообщение: e38534e7-b24f-4cab-8781-e61e107c3abe
+SingleMessageConsumer получил: {'message_id': 'e38534e7-b24f-4cab-8781-e61e107c3abe', 'user_id': 'user_15', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:40.122146', 'metadata': {'sequence': 16, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'da14b46f-37a0-4b97-a4ae-41cacafb4bca', 'user_id': 'user_17', 'action': 'login', 'timestamp': '2025-10-26T17:08:40.325705', 'metadata': {'sequence': 17, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'da14b46f-37a0-4b97-a4ae-41cacafb4bca', 'user_id': 'user_17', 'action': 'login', 'timestamp': '2025-10-26T17:08:40.325705', 'metadata': {'sequence': 17, 'source': 'test_app'}}
+2025-10-26 17:08:40,352 - consumers - INFO - Обработано сообщение: da14b46f-37a0-4b97-a4ae-41cacafb4bca
+2025-10-26 17:08:40,353 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 15
+Отправлено сообщение: {'message_id': '9db714d0-c2c5-4a75-9dc1-d14f0e29b955', 'user_id': 'user_82', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:40.530613', 'metadata': {'sequence': 18, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '9db714d0-c2c5-4a75-9dc1-d14f0e29b955', 'user_id': 'user_82', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:40.530613', 'metadata': {'sequence': 18, 'source': 'test_app'}}
+2025-10-26 17:08:40,574 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 4
+2025-10-26 17:08:40,574 - consumers - INFO - Обработано сообщение: 9db714d0-c2c5-4a75-9dc1-d14f0e29b955
+Отправлено сообщение: {'message_id': 'ea381093-f9a7-48a3-b8a4-10fbaed93469', 'user_id': 'user_100', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:40.731898', 'metadata': {'sequence': 19, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'ea381093-f9a7-48a3-b8a4-10fbaed93469', 'user_id': 'user_100', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:40.731898', 'metadata': {'sequence': 19, 'source': 'test_app'}}
+2025-10-26 17:08:40,771 - consumers - INFO - Обработано сообщение: ea381093-f9a7-48a3-b8a4-10fbaed93469
+2025-10-26 17:08:40,774 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 8
+Отправлено сообщение: {'message_id': '8e386fc5-2f5f-43db-9eb7-d8c38593fad5', 'user_id': 'user_88', 'action': 'logout', 'timestamp': '2025-10-26T17:08:40.934767', 'metadata': {'sequence': 20, 'source': 'test_app'}}
+2025-10-26 17:08:40,963 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 16
+2025-10-26 17:08:40,963 - consumers - INFO - Обработано сообщение: 8e386fc5-2f5f-43db-9eb7-d8c38593fad5
+SingleMessageConsumer получил: {'message_id': '8e386fc5-2f5f-43db-9eb7-d8c38593fad5', 'user_id': 'user_88', 'action': 'logout', 'timestamp': '2025-10-26T17:08:40.934767', 'metadata': {'sequence': 20, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'ba191258-6a5d-4a1d-9201-4f9e4a210c57', 'user_id': 'user_75', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:41.138240', 'metadata': {'sequence': 21, 'source': 'test_app'}}
+2025-10-26 17:08:41,163 - consumers - INFO - Обработано сообщение: ba191258-6a5d-4a1d-9201-4f9e4a210c57
+2025-10-26 17:08:41,166 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 9
+SingleMessageConsumer получил: {'message_id': 'ba191258-6a5d-4a1d-9201-4f9e4a210c57', 'user_id': 'user_75', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:41.138240', 'metadata': {'sequence': 21, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '39e2a250-99b1-496a-bf2f-74ef5467c5ad', 'user_id': 'user_62', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:41.341257', 'metadata': {'sequence': 22, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '39e2a250-99b1-496a-bf2f-74ef5467c5ad', 'user_id': 'user_62', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:41.341257', 'metadata': {'sequence': 22, 'source': 'test_app'}}
+2025-10-26 17:08:41,374 - consumers - INFO - Обработано сообщение: 39e2a250-99b1-496a-bf2f-74ef5467c5ad
+2025-10-26 17:08:41,375 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 10
+Отправлено сообщение: {'message_id': 'eb2de1a9-931c-46e8-a42e-7046246a63cd', 'user_id': 'user_52', 'action': 'login', 'timestamp': '2025-10-26T17:08:41.545559', 'metadata': {'sequence': 23, 'source': 'test_app'}}
+2025-10-26 17:08:41,574 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:41,576 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 11
+2025-10-26 17:08:41,579 - consumers - INFO - Обработано сообщение: eb2de1a9-931c-46e8-a42e-7046246a63cd
+SingleMessageConsumer получил: {'message_id': 'eb2de1a9-931c-46e8-a42e-7046246a63cd', 'user_id': 'user_52', 'action': 'login', 'timestamp': '2025-10-26T17:08:41.545559', 'metadata': {'sequence': 23, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'cea6c2f2-9c52-452b-b49f-50b122a9426d', 'user_id': 'user_57', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:41.747042', 'metadata': {'sequence': 24, 'source': 'test_app'}}
+2025-10-26 17:08:41,771 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 5
+2025-10-26 17:08:41,772 - consumers - INFO - Обработано сообщение: cea6c2f2-9c52-452b-b49f-50b122a9426d
+SingleMessageConsumer получил: {'message_id': 'cea6c2f2-9c52-452b-b49f-50b122a9426d', 'user_id': 'user_57', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:41.747042', 'metadata': {'sequence': 24, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '31fec88a-a5bd-4739-b0e8-e793d1330fe9', 'user_id': 'user_38', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:41.962815', 'metadata': {'sequence': 25, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': '31fec88a-a5bd-4739-b0e8-e793d1330fe9', 'user_id': 'user_38', 'action': 'view_page', 'timestamp': '2025-10-26T17:08:41.962815', 'metadata': {'sequence': 25, 'source': 'test_app'}}
+2025-10-26 17:08:41,987 - consumers - INFO - Получена пачка из 4 сообщений
+2025-10-26 17:08:41,989 - consumers - INFO - Обработано сообщение: 31fec88a-a5bd-4739-b0e8-e793d1330fe9
+2025-10-26 17:08:41,990 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 17
+Отправлено сообщение: {'message_id': '29228fb0-c6f5-495c-87d8-e476e34f49ea', 'user_id': 'user_95', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.164890', 'metadata': {'sequence': 26, 'source': 'test_app'}}
+2025-10-26 17:08:42,188 - consumers - INFO - Обработано сообщение: 29228fb0-c6f5-495c-87d8-e476e34f49ea
+2025-10-26 17:08:42,189 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 2, оффсет 18
+SingleMessageConsumer получил: {'message_id': '29228fb0-c6f5-495c-87d8-e476e34f49ea', 'user_id': 'user_95', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.164890', 'metadata': {'sequence': 26, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': 'c0738999-6ed4-409d-bbd2-b6733b57ecbf', 'user_id': 'user_32', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.367651', 'metadata': {'sequence': 27, 'source': 'test_app'}}
+SingleMessageConsumer получил: {'message_id': 'c0738999-6ed4-409d-bbd2-b6733b57ecbf', 'user_id': 'user_32', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.367651', 'metadata': {'sequence': 27, 'source': 'test_app'}}
+2025-10-26 17:08:42,402 - consumers - INFO - Обработано сообщение: c0738999-6ed4-409d-bbd2-b6733b57ecbf
+2025-10-26 17:08:42,405 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 12
+Отправлено сообщение: {'message_id': '73de1e40-2068-4cd7-9a4b-79bfab82ff8e', 'user_id': 'user_3', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:42.570394', 'metadata': {'sequence': 28, 'source': 'test_app'}}
+2025-10-26 17:08:42,598 - consumers - INFO - Обработано сообщение: 73de1e40-2068-4cd7-9a4b-79bfab82ff8e
+2025-10-26 17:08:42,601 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 1, оффсет 6
+SingleMessageConsumer получил: {'message_id': '73de1e40-2068-4cd7-9a4b-79bfab82ff8e', 'user_id': 'user_3', 'action': 'add_to_cart', 'timestamp': '2025-10-26T17:08:42.570394', 'metadata': {'sequence': 28, 'source': 'test_app'}}
+Отправлено сообщение: {'message_id': '7372d8ff-eb1a-4da9-a86d-b95dfda476ff', 'user_id': 'user_26', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.772073', 'metadata': {'sequence': 29, 'source': 'test_app'}}
+2025-10-26 17:08:42,794 - producer - INFO - Сообщение успешно доставлено в топик user-actions, партиция 0, оффсет 13
+2025-10-26 17:08:42,795 - consumers - INFO - Обработано сообщение: 7372d8ff-eb1a-4da9-a86d-b95dfda476ff
+SingleMessageConsumer получил: {'message_id': '7372d8ff-eb1a-4da9-a86d-b95dfda476ff', 'user_id': 'user_26', 'action': 'purchase', 'timestamp': '2025-10-26T17:08:42.772073', 'metadata': {'sequence': 29, 'source': 'test_app'}}
+2025-10-26 17:08:44,543 - consumers - INFO - Получена пачка из 3 сообщений
+✅ Отправка завершена: 30/30 успешно
+
+============================================================
+✅ ПРИЛОЖЕНИЕ РАБОТАЕТ!
+   SingleMessageConsumer - обрабатывает по одному сообщению
+   BatchMessageConsumer  - обрабатывает пачки по 10+ сообщений
+   Kafka UI доступен по: http://localhost:8080
+   Нажмите Ctrl+C для остановки
+============================================================
+2025-10-26 17:08:46,582 - consumers - INFO - Получена пачка из 2 сообщений
+2025-10-26 17:08:46,994 - consumers - INFO - Получена пачка из 1 сообщений
+
+🛑 Завершение работы...
+👋 Приложение остановлено
+2025-10-26 17:09:11,820 - kafka.producer.kafka - INFO - Closing the Kafka producer with 4294967.0 secs timeout.
+2025-10-26 17:09:11,821 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:19092 <connected> [IPv6 ('::1', 19092, 0, 0)]>: Closing connection. 
+2025-10-26 17:09:11,821 - kafka.conn - INFO - <BrokerConnection node_id=2 host=localhost:19093 <connected> [IPv6 ('::1', 19093, 0, 0)]>: Closing connection. 
+2025-10-26 17:09:11,822 - kafka.conn - INFO - <BrokerConnection node_id=3 host=localhost:19094 <connected> [IPv6 ('::1', 19094, 0, 0)]>: Closing connection. 
+
+Process finished with exit code 0
